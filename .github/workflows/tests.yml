@@ -23,32 +23,32 @@ jobs:
         javaVersion: ["21"]
         ELASTICSEARCH_VERSION: ["7.17.10", "8.14.1"]
         experimental: [false]
-        commandboxVersion: ["7.0.24-rc.5"]
+        commandboxVersion: ["7.0.24-rc.7"]
         include:
           - cfengine: "boxlang@1"
             coldboxVersion: "8"
             javaVersion: "21"
             ELASTICSEARCH_VERSION: "8.14.1"
             experimental: false
-            commandboxVersion: "7.0.24-rc.5"
+            commandboxVersion: "7.0.24-rc.7"
           - cfengine: "boxlang@1"
             coldboxVersion: "8"
             javaVersion: "21"
             ELASTICSEARCH_VERSION: "7.17.10"
             experimental: false
-            commandboxVersion: "7.0.24-rc.5"
+            commandboxVersion: "7.0.24-rc.7"
           - cfengine: "adobe@2021"
             coldboxVersion: "^7"
             javaVersion: "21"
             ELASTICSEARCH_VERSION: "8.14.1"
             experimental: true
-            commandboxVersion: "7.0.24-rc.5"
+            commandboxVersion: "7.0.24-rc.7"
           - cfengine: "boxlang@be"
             coldboxVersion: "be"
             javaVersion: "21"
             ELASTICSEARCH_VERSION: "8.14.1"
             experimental: true
-            commandboxVersion: "7.0.24-rc.5"
+            commandboxVersion: "7.0.24-rc.7"
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
